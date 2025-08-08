@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "projects": {
+    "sequelize": "libs/sequelize",
+    "shared": "libs/shared",
+    "withdraw": "libs/withdraw",
+    "withdraw-zozitech": "apps/withdraw-zozitech"
+  }
+}
